@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Adrian Saputra</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;800;900&family=Playfair+Display:ital,wght@1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+    <div id="progress-bar"></div>
+    <button id="backToTop" class="magnetic" title="Kembali ke atas"><i class="fas fa-chevron-up"></i></button>
+
+    <nav class="top-nav">
+        <a href="index.html" class="sub-logo" style="text-decoration: none;">← BERANDA</a>
+        <div class="nav-links">
+            <a href="about.html">ABOUT</a>
+            <a href="projects.html" class="active">PROJECTS</a>
+            <a href="journey.html">JOURNEY</a>
+            <a href="skills.html">SKILLS</a>
+            <a href="contact.html">CONTACT</a>
+        </div>
+        <div class="nav-actions">
+            <span class="status"><span class="dot"></span> TERBUKA UNTUK KOLABORASI</span>
+            <button id="themeToggle" class="theme-toggle magnetic" title="Ganti Tema">
+                <i class="fas fa-sun"></i>
+            </button>
+        </div>
+    </nav>
+
+    <section class="portfolio" id="projects" style="padding-top: 120px;">
+        <div class="section-header">
+            <div>
+                <span class="section-sub">WHAT I BUILD & DESIGN</span>
+                <h2 class="section-title">SELECTED PROJECTS</h2>
+            </div>
+            <a href="journey.html" class="view-all">LIHAT PERJALANAN SAYA <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="portfolio-grid">
+            <div class="portfolio-card fade-in">
+                <span class="card-num">01</span>
+                <div class="card-image">
+                    <i class="fas fa-mobile-screen-button card-icon"></i>
+                </div>
+                <div class="card-content">
+                    <h3>UI/UX CASE STUDY</h3>
+                    <p>DESAIN ANTARMUKA APLIKASI MOBILE</p>
+                </div>
+            </div>
+
+            <div class="portfolio-card fade-in">
+                <span class="card-num">02</span>
+                <div class="card-image">
+                    <i class="fas fa-code card-icon"></i>
+                </div>
+                <div class="card-content">
+                    <h3>E-COMMERCE WEB</h3>
+                    <p>SISTEM TOKO ONLINE & WOOCOMMERCE</p>
+                </div>
+            </div>
+
+            <div class="portfolio-card fade-in">
+                <span class="card-num">03</span>
+                <div class="card-image">
+                    <i class="fas fa-layer-group card-icon"></i>
+                </div>
+                <div class="card-content">
+                    <h3>DESIGN SYSTEM</h3>
+                    <p>KOMPONEN UI DASHBOARD MODERN</p>
+                </div>
+            </div>
+
+            <div class="portfolio-card fade-in">
+                <span class="card-num">04</span>
+                <div class="card-image">
+                    <i class="fas fa-laptop-code card-icon"></i>
+                </div>
+                <div class="card-content">
+                    <h3>INTERACTIVE WEB</h3>
+                    <p>HALAMAN LANDING PAGE INTERAKTIF</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="comparison-wrapper fade-in">
+            <div class="comparison-header">
+                <div>
+                    <span class="section-sub">INTERACTIVE PREVIEW</span>
+                    <h3 class="comparison-title">DESIGN TO CODE</h3>
+                </div>
+                <p>Geser garis merah untuk membandingkan konsep wireframe awal dengan hasil implementasi kode.</p>
+            </div>
+
+            <div class="ba-slider" id="baSlider">
+                <div class="ba-image-after">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=1200" alt="Final Code Output">
+                    <span class="ba-label label-after">FINAL CODE</span>
+                </div>
+                <div class="ba-image-before" id="baBefore">
+                    <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?auto=format&fit=crop&q=80&w=1200" alt="Wireframe Design">
+                    <span class="ba-label label-before">WIREFRAME / UI</span>
+                </div>
+                <div class="ba-handle" id="baHandle">
+                    <div class="ba-circle"><i class="fas fa-arrows-left-right"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
